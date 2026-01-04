@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "AN2AwH1u/4U=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ibrah\\Desktop\\FotoğrafRandevuSistemi\\FotoğrafRandevuSistemi\\FotoğrafRandevuSistemi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ibrah\\.nuget\\packages\\system.configuration.configurationmanager\\10.0.1\\system.configuration.configurationmanager.10.0.1.nupkg.sha512",
+    "C:\\Users\\ibrah\\.nuget\\packages\\system.data.oledb\\10.0.1\\system.data.oledb.10.0.1.nupkg.sha512",
+    "C:\\Users\\ibrah\\.nuget\\packages\\system.diagnostics.eventlog\\10.0.1\\system.diagnostics.eventlog.10.0.1.nupkg.sha512",
+    "C:\\Users\\ibrah\\.nuget\\packages\\system.diagnostics.performancecounter\\10.0.1\\system.diagnostics.performancecounter.10.0.1.nupkg.sha512",
+    "C:\\Users\\ibrah\\.nuget\\packages\\system.security.cryptography.protecteddata\\10.0.1\\system.security.cryptography.protecteddata.10.0.1.nupkg.sha512",
+    "C:\\Users\\ibrah\\.nuget\\packages\\system.threading.accesscontrol\\10.0.1\\system.threading.accesscontrol.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

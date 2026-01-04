@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FotoğrafRandevuSistemi", "FotoğrafRandevuSistemi\FotoğrafRandevuSistemi.csproj", "{3FB66FF3-2B69-4970-9600-467C7120A10A}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "FotografYonetimSistemiSetup", "FotografYonetimSistemiSetup\FotografYonetimSistemiSetup.vdproj", "{1E1DC7FC-C3DD-5E04-7448-6B15A9E0A14B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3FB66FF3-2B69-4970-9600-467C7120A10A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FB66FF3-2B69-4970-9600-467C7120A10A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FB66FF3-2B69-4970-9600-467C7120A10A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FB66FF3-2B69-4970-9600-467C7120A10A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E1DC7FC-C3DD-5E04-7448-6B15A9E0A14B}.Debug|Any CPU.ActiveCfg = Debug
+		{1E1DC7FC-C3DD-5E04-7448-6B15A9E0A14B}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {526ABFB6-7752-4973-A04E-C359EC749764}
+	EndGlobalSection
+EndGlobal

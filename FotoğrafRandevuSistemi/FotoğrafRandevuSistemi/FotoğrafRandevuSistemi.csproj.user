@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Ayarlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FotografciEkle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Kullaniciİşlemleri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="KullanıcıGirişi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MüşteriEkle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RandevuOluşturma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RandevuOnaylama.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="İletişimBölümü.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
